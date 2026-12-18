@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ebola 2014 Data Clean</title>
+  <meta name="description" content="A cleaned, validated version of the WHO 2014–15 West Africa Ebola time series, with every data-quality fix documented.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a78d6'/%3E%3Cpath d='M6 24 L13 15 L18 19 L26 8' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+
+    <header class="intro">
+      <p class="eyebrow">Data cleaning case study</p>
+      <h1>The 2014 West Africa Ebola outbreak, cleaned and checked</h1>
+      <p class="lede">
+        WHO's situation reports were hand-copied into a public spreadsheet, and it shows: dates out of order,
+        counts that go backwards, more deaths than cases. This page shows the outbreak from the cleaned data
+        and documents every fix, so you can see exactly what changed and why.
+      </p>
+    </header>
+
+    <section class="tiles" aria-label="Summary">
+      <div class="tile">
+        <div class="tile-label">Reported cases</div>
+        <div class="tile-value" id="t-cases">–</div>
+        <div class="tile-note" id="t-cases-note"></div>
+      </div>
+      <div class="tile">
+        <div class="tile-label">Reported deaths</div>
+        <div class="tile-value" id="t-deaths">–</div>
+        <div class="tile-note" id="t-deaths-note"></div>
+      </div>
+      <div class="tile">
+        <div class="tile-label">Records flagged</div>
+        <div class="tile-value" id="t-flags">–</div>
+        <div class="tile-note">Kept as reported, marked for review</div>
+      </div>
+      <div class="tile">
+        <div class="tile-label">Validation checks</div>
+        <div class="tile-value" id="t-checks">–</div>
+        <div class="tile-note" id="t-checks-note"></div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="chart-title">
+      <div class="card-head">
+        <div>
+          <h2 id="chart-title">Cumulative cases in the three most affected countries</h2>
+          <p class="card-sub" id="chart-sub"></p>
+        </div>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Measure">
+            <button type="button" data-metric="cases" aria-pressed="true">Cases</button>
+            <button type="button" data-metric="deaths" aria-pressed="false">Deaths</button>
+          </div>
+          <div class="seg" role="group" aria-label="Values">
+            <button type="button" data-mode="raw" aria-pressed="true">As reported</button>
+            <button type="button" data-mode="max" aria-pressed="false">Running max</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="legend" id="legend"></div>
+
+      <div class="chart-wrap" id="chart-wrap">
+        <svg id="chart" role="img" aria-labelledby="chart-title chart-sub" tabindex="0"></svg>
+        <div class="tooltip" id="tooltip" role="status" aria-live="polite" hidden></div>
+      </div>
+
+      <p class="chart-note" id="chart-note"></p>
+
+      <details class="table-view">
+        <summary>Show the numbers behind this chart</summary>
+        <div class="table-scroll"><table id="chart-table"></table></div>
+      </details>
+    </section>
+
+    <div class="two-col">
+      <section class="card" aria-labelledby="fixes-title">
+        <h2 id="fixes-title">What was wrong with the raw data</h2>
+        <p class="card-sub">Six problems, each confirmed in the source file. Some could be fixed outright; the rest were flagged, because guessing would invent history.</p>
+        <ol class="fixes" id="fixes"></ol>
+      </section>
+
+      <section class="card" aria-labelledby="other-title">
+        <h2 id="other-title">Countries with imported cases</h2>
+        <p class="card-sub">Five more countries reported cases, each traced back to an imported case. Too small to share an axis with the main three, so they're listed here.</p>
+        <div class="table-scroll"><table id="other-table"></table></div>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="flags-title">
+      <h2 id="flags-title">Every flagged record</h2>
+      <p class="card-sub">These values were left exactly as WHO reported them. A count going down can be a typo or a genuine revision, and the data alone can't tell which.</p>
+      <details class="table-view">
+        <summary id="flags-summary">Show flagged records</summary>
+        <div class="table-scroll"><table id="flags-table"></table></div>
+      </details>
+    </section>
+
+    <footer class="foot">
+      <div class="downloads">
+        <a class="btn" href="ebola_tidy.csv" download>Download cleaned data (CSV)</a>
+        <a class="btn btn-quiet" href="issues.csv" download>Download flagged records (CSV)</a>
+      </div>
+      <p>
+        Source: WHO situation reports, digitised by Caitlin Rivers
+        (<a href="https://github.com/cmrivers/ebola">github.com/cmrivers/ebola</a>).
+        Cleaned with Python and pandas; the pipeline validates its own output before anything is published.
+        Figures are cumulative counts as reported and include suspected and probable cases.
+      </p>
+    </footer>
+
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

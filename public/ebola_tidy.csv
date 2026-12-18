@@ -1,0 +1,376 @@
+date,day_index,country,cases,deaths,cases_decreased,cases_running_max,deaths_decreased,deaths_running_max,deaths_exceed_cases
+2014-03-22,0,Guinea,49.0,29.0,False,49.0,False,29.0,False
+2014-03-24,2,Guinea,86.0,59.0,False,86.0,False,59.0,False
+2014-03-25,3,Guinea,86.0,60.0,False,86.0,False,60.0,False
+2014-03-26,4,Guinea,86.0,62.0,False,86.0,False,62.0,False
+2014-03-27,5,Guinea,103.0,66.0,False,103.0,False,66.0,False
+2014-03-27,5,Liberia,8.0,6.0,False,8.0,False,6.0,False
+2014-03-27,5,Sierra Leone,6.0,5.0,False,6.0,False,5.0,False
+2014-03-28,6,Guinea,112.0,70.0,False,112.0,False,70.0,False
+2014-03-28,6,Liberia,3.0,3.0,True,8.0,True,6.0,False
+2014-03-28,6,Sierra Leone,2.0,2.0,True,6.0,True,5.0,False
+2014-03-29,7,Guinea,112.0,70.0,False,112.0,False,70.0,False
+2014-03-29,7,Liberia,7.0,2.0,False,8.0,True,6.0,False
+2014-03-31,9,Guinea,122.0,80.0,False,122.0,False,80.0,False
+2014-03-31,9,Liberia,8.0,4.0,False,8.0,False,6.0,False
+2014-03-31,9,Sierra Leone,2.0,2.0,False,6.0,False,5.0,False
+2014-04-01,10,Guinea,127.0,83.0,False,127.0,False,83.0,False
+2014-04-01,10,Liberia,8.0,5.0,False,8.0,False,6.0,False
+2014-04-01,10,Sierra Leone,2.0,2.0,False,6.0,False,5.0,False
+2014-04-04,13,Guinea,143.0,86.0,False,143.0,False,86.0,False
+2014-04-04,13,Liberia,18.0,7.0,False,18.0,False,7.0,False
+2014-04-04,13,Sierra Leone,2.0,2.0,False,6.0,False,5.0,False
+2014-04-07,16,Guinea,151.0,95.0,False,151.0,False,95.0,False
+2014-04-07,16,Liberia,21.0,10.0,False,21.0,False,10.0,False
+2014-04-07,16,Sierra Leone,2.0,2.0,False,6.0,False,5.0,False
+2014-04-09,18,Guinea,158.0,101.0,False,158.0,False,101.0,False
+2014-04-09,18,Liberia,25.0,12.0,False,25.0,False,12.0,False
+2014-04-09,18,Sierra Leone,2.0,2.0,False,6.0,False,5.0,False
+2014-04-11,20,Guinea,159.0,106.0,False,159.0,False,106.0,False
+2014-04-11,20,Liberia,26.0,13.0,False,26.0,False,13.0,False
+2014-04-11,20,Sierra Leone,2.0,2.0,False,6.0,False,5.0,False
+2014-04-14,23,Guinea,168.0,108.0,False,168.0,False,108.0,False
+2014-04-15,24,Sierra Leone,12.0,,False,12.0,False,,False
+2014-04-16,25,Guinea,197.0,122.0,False,197.0,False,122.0,False
+2014-04-16,25,Liberia,27.0,13.0,False,27.0,False,13.0,False
+2014-04-17,26,Guinea,203.0,129.0,False,203.0,False,129.0,False
+2014-04-17,26,Liberia,27.0,,False,27.0,False,,False
+2014-04-20,29,Guinea,208.0,136.0,False,208.0,False,136.0,False
+2014-04-20,29,Liberia,,6.0,False,,True,13.0,False
+2014-04-21,30,Liberia,34.0,11.0,False,34.0,False,13.0,False
+2014-04-22,31,Sierra Leone,0.0,0.0,True,12.0,True,5.0,False
+2014-04-23,32,Guinea,218.0,141.0,False,218.0,False,141.0,False
+2014-04-23,32,Sierra Leone,0.0,0.0,False,12.0,False,5.0,False
+2014-04-24,33,Liberia,35.0,,False,35.0,False,,False
+2014-04-24,33,Sierra Leone,0.0,0.0,False,12.0,False,5.0,False
+2014-04-26,35,Guinea,224.0,143.0,False,224.0,False,143.0,False
+2014-04-26,35,Sierra Leone,0.0,0.0,False,12.0,False,5.0,False
+2014-05-01,40,Guinea,226.0,149.0,False,226.0,False,149.0,False
+2014-05-01,40,Liberia,13.0,11.0,True,35.0,False,13.0,False
+2014-05-01,40,Sierra Leone,0.0,0.0,False,12.0,False,5.0,False
+2014-05-03,42,Guinea,231.0,155.0,False,231.0,False,155.0,False
+2014-05-03,42,Liberia,13.0,11.0,False,35.0,False,13.0,False
+2014-05-03,42,Sierra Leone,0.0,0.0,False,12.0,False,5.0,False
+2014-05-05,44,Guinea,235.0,157.0,False,235.0,False,157.0,False
+2014-05-05,44,Liberia,13.0,11.0,False,35.0,False,13.0,False
+2014-05-05,44,Sierra Leone,0.0,0.0,False,12.0,False,5.0,False
+2014-05-07,46,Guinea,236.0,158.0,False,236.0,False,158.0,False
+2014-05-07,46,Liberia,13.0,11.0,False,35.0,False,13.0,False
+2014-05-07,46,Sierra Leone,0.0,0.0,False,12.0,False,5.0,False
+2014-05-10,49,Guinea,233.0,157.0,True,236.0,True,158.0,False
+2014-05-10,49,Liberia,12.0,11.0,True,35.0,False,13.0,False
+2014-05-10,49,Sierra Leone,0.0,0.0,False,12.0,False,5.0,False
+2014-05-12,51,Guinea,248.0,171.0,False,248.0,False,171.0,False
+2014-05-12,51,Liberia,12.0,11.0,False,35.0,False,13.0,False
+2014-05-12,51,Sierra Leone,0.0,0.0,False,12.0,False,5.0,False
+2014-05-23,62,Guinea,258.0,174.0,False,258.0,False,174.0,False
+2014-05-23,62,Liberia,12.0,11.0,False,35.0,False,13.0,False
+2014-05-23,62,Sierra Leone,0.0,0.0,False,12.0,False,5.0,False
+2014-05-27,66,Guinea,281.0,186.0,False,281.0,False,186.0,False
+2014-05-27,66,Liberia,12.0,11.0,False,35.0,False,13.0,False
+2014-05-27,66,Sierra Leone,16.0,5.0,False,16.0,False,5.0,False
+2014-05-28,67,Guinea,291.0,193.0,False,291.0,False,193.0,False
+2014-05-28,67,Liberia,13.0,12.0,False,35.0,False,13.0,False
+2014-05-28,67,Sierra Leone,50.0,6.0,False,50.0,False,6.0,False
+2014-06-01,71,Guinea,328.0,208.0,False,328.0,False,208.0,False
+2014-06-01,71,Liberia,13.0,12.0,False,35.0,False,13.0,False
+2014-06-01,71,Sierra Leone,79.0,6.0,False,79.0,False,6.0,False
+2014-06-03,73,Guinea,344.0,215.0,False,344.0,False,215.0,False
+2014-06-03,73,Liberia,13.0,12.0,False,35.0,False,13.0,False
+2014-06-03,73,Sierra Leone,,6.0,False,,False,6.0,False
+2014-06-05,75,Liberia,13.0,,False,35.0,False,,False
+2014-06-05,75,Sierra Leone,81.0,6.0,False,81.0,False,6.0,False
+2014-06-10,80,Guinea,351.0,226.0,False,351.0,False,226.0,False
+2014-06-10,80,Liberia,13.0,24.0,False,35.0,False,24.0,True
+2014-06-10,80,Sierra Leone,89.0,7.0,False,89.0,False,7.0,False
+2014-06-16,86,Guinea,398.0,264.0,False,398.0,False,264.0,False
+2014-06-16,86,Liberia,33.0,24.0,False,35.0,False,24.0,False
+2014-06-17,87,Sierra Leone,97.0,49.0,False,97.0,False,49.0,False
+2014-06-18,88,Guinea,390.0,267.0,True,398.0,False,267.0,False
+2014-06-18,88,Sierra Leone,136.0,28.0,False,136.0,True,49.0,False
+2014-06-19,89,Liberia,41.0,25.0,False,41.0,False,25.0,False
+2014-06-20,90,Guinea,390.0,270.0,False,398.0,False,270.0,False
+2014-06-20,90,Sierra Leone,158.0,34.0,False,158.0,False,49.0,False
+2014-06-22,92,Liberia,51.0,34.0,False,51.0,False,34.0,False
+2014-06-30,100,Guinea,413.0,303.0,False,413.0,False,303.0,False
+2014-06-30,100,Liberia,107.0,65.0,False,107.0,False,65.0,False
+2014-06-30,100,Sierra Leone,239.0,99.0,False,239.0,False,99.0,False
+2014-07-02,102,Guinea,412.0,305.0,True,413.0,False,305.0,False
+2014-07-02,102,Liberia,115.0,75.0,False,115.0,False,75.0,False
+2014-07-02,102,Sierra Leone,252.0,101.0,False,252.0,False,101.0,False
+2014-07-06,106,Guinea,408.0,307.0,True,413.0,False,307.0,False
+2014-07-06,106,Liberia,131.0,84.0,False,131.0,False,84.0,False
+2014-07-06,106,Sierra Leone,305.0,127.0,False,305.0,False,127.0,False
+2014-07-08,108,Guinea,409.0,309.0,False,413.0,False,309.0,False
+2014-07-08,108,Liberia,142.0,88.0,False,142.0,False,88.0,False
+2014-07-08,108,Sierra Leone,337.0,142.0,False,337.0,False,142.0,False
+2014-07-12,112,Guinea,406.0,304.0,True,413.0,True,309.0,False
+2014-07-12,112,Liberia,172.0,105.0,False,172.0,False,105.0,False
+2014-07-12,112,Sierra Leone,386.0,194.0,False,386.0,False,194.0,False
+2014-07-14,114,Guinea,411.0,310.0,False,413.0,False,310.0,False
+2014-07-14,114,Liberia,174.0,106.0,False,174.0,False,106.0,False
+2014-07-14,114,Sierra Leone,397.0,197.0,False,397.0,False,197.0,False
+2014-07-17,117,Guinea,410.0,310.0,True,413.0,False,310.0,False
+2014-07-17,117,Liberia,196.0,116.0,False,196.0,False,116.0,False
+2014-07-17,117,Sierra Leone,442.0,206.0,False,442.0,False,206.0,False
+2014-07-20,120,Guinea,415.0,314.0,False,415.0,False,314.0,False
+2014-07-20,120,Liberia,224.0,127.0,False,224.0,False,127.0,False
+2014-07-20,120,Sierra Leone,454.0,219.0,False,454.0,False,219.0,False
+2014-07-23,123,Guinea,427.0,319.0,False,427.0,False,319.0,False
+2014-07-23,123,Liberia,249.0,129.0,False,249.0,False,129.0,False
+2014-07-23,123,Nigeria,0.0,0.0,False,0.0,False,0.0,False
+2014-07-23,123,Sierra Leone,525.0,224.0,False,525.0,False,224.0,False
+2014-07-27,127,Guinea,460.0,339.0,False,460.0,False,339.0,False
+2014-07-27,127,Liberia,329.0,156.0,False,329.0,False,156.0,False
+2014-07-27,127,Nigeria,1.0,1.0,False,1.0,False,1.0,False
+2014-07-27,127,Sierra Leone,533.0,233.0,False,533.0,False,233.0,False
+2014-07-30,130,Guinea,472.0,346.0,False,472.0,False,346.0,False
+2014-07-30,130,Liberia,391.0,227.0,False,391.0,False,227.0,False
+2014-07-30,130,Nigeria,3.0,1.0,False,3.0,False,1.0,False
+2014-07-30,130,Sierra Leone,574.0,252.0,False,574.0,False,252.0,False
+2014-08-01,132,Guinea,485.0,358.0,False,485.0,False,358.0,False
+2014-08-01,132,Liberia,468.0,255.0,False,468.0,False,255.0,False
+2014-08-01,132,Nigeria,4.0,1.0,False,4.0,False,1.0,False
+2014-08-01,132,Sierra Leone,646.0,273.0,False,646.0,False,273.0,False
+2014-08-04,135,Guinea,495.0,363.0,False,495.0,False,363.0,False
+2014-08-04,135,Liberia,516.0,282.0,False,516.0,False,282.0,False
+2014-08-04,135,Nigeria,9.0,1.0,False,9.0,False,1.0,False
+2014-08-04,135,Sierra Leone,691.0,286.0,False,691.0,False,286.0,False
+2014-08-06,137,Guinea,495.0,367.0,False,495.0,False,367.0,False
+2014-08-06,137,Liberia,554.0,294.0,False,554.0,False,294.0,False
+2014-08-06,137,Nigeria,13.0,2.0,False,13.0,False,2.0,False
+2014-08-06,137,Sierra Leone,717.0,298.0,False,717.0,False,298.0,False
+2014-08-09,140,Guinea,506.0,373.0,False,506.0,False,373.0,False
+2014-08-09,140,Liberia,599.0,323.0,False,599.0,False,323.0,False
+2014-08-09,140,Nigeria,13.0,2.0,False,13.0,False,2.0,False
+2014-08-09,140,Sierra Leone,730.0,315.0,False,730.0,False,315.0,False
+2014-08-11,142,Guinea,510.0,377.0,False,510.0,False,377.0,False
+2014-08-11,142,Liberia,670.0,355.0,False,670.0,False,355.0,False
+2014-08-11,142,Nigeria,12.0,3.0,True,13.0,False,3.0,False
+2014-08-11,142,Sierra Leone,783.0,334.0,False,783.0,False,334.0,False
+2014-08-13,144,Guinea,519.0,380.0,False,519.0,False,380.0,False
+2014-08-13,144,Liberia,786.0,413.0,False,786.0,False,413.0,False
+2014-08-13,144,Nigeria,12.0,4.0,False,13.0,False,4.0,False
+2014-08-13,144,Sierra Leone,810.0,348.0,False,810.0,False,348.0,False
+2014-08-16,147,Guinea,543.0,394.0,False,543.0,False,394.0,False
+2014-08-16,147,Liberia,834.0,466.0,False,834.0,False,466.0,False
+2014-08-16,147,Nigeria,15.0,4.0,False,15.0,False,4.0,False
+2014-08-16,147,Sierra Leone,848.0,365.0,False,848.0,False,365.0,False
+2014-08-18,149,Guinea,579.0,396.0,False,579.0,False,396.0,False
+2014-08-18,149,Liberia,972.0,576.0,False,972.0,False,576.0,False
+2014-08-18,149,Nigeria,15.0,4.0,False,15.0,False,4.0,False
+2014-08-18,149,Sierra Leone,907.0,374.0,False,907.0,False,374.0,False
+2014-08-20,151,Guinea,607.0,406.0,False,607.0,False,406.0,False
+2014-08-20,151,Liberia,1082.0,624.0,False,1082.0,False,624.0,False
+2014-08-20,151,Nigeria,16.0,5.0,False,16.0,False,5.0,False
+2014-08-20,151,Sierra Leone,910.0,392.0,False,910.0,False,392.0,False
+2014-08-26,157,Guinea,648.0,430.0,False,648.0,False,430.0,False
+2014-08-26,157,Liberia,1378.0,694.0,False,1378.0,False,694.0,False
+2014-08-26,157,Nigeria,17.0,6.0,False,17.0,False,6.0,False
+2014-08-26,157,Sierra Leone,1026.0,422.0,False,1026.0,False,422.0,False
+2014-08-31,162,Guinea,771.0,494.0,False,771.0,False,494.0,False
+2014-08-31,162,Liberia,1698.0,871.0,False,1698.0,False,871.0,False
+2014-08-31,162,Nigeria,21.0,7.0,False,21.0,False,7.0,False
+2014-08-31,162,Senegal,1.0,,False,1.0,False,,False
+2014-08-31,162,Sierra Leone,1216.0,476.0,False,1216.0,False,476.0,False
+2014-09-05,167,Guinea,812.0,517.0,False,812.0,False,517.0,False
+2014-09-05,167,Liberia,1871.0,1089.0,False,1871.0,False,1089.0,False
+2014-09-05,167,Nigeria,22.0,8.0,False,22.0,False,8.0,False
+2014-09-05,167,Senegal,1.0,,False,1.0,False,,False
+2014-09-05,167,Sierra Leone,1261.0,491.0,False,1261.0,False,491.0,False
+2014-09-07,169,Guinea,861.0,557.0,False,861.0,False,557.0,False
+2014-09-07,169,Liberia,2081.0,1137.0,False,2081.0,False,1137.0,False
+2014-09-07,169,Nigeria,21.0,8.0,True,22.0,False,8.0,False
+2014-09-07,169,Senegal,3.0,0.0,False,3.0,False,0.0,False
+2014-09-07,169,Sierra Leone,1424.0,524.0,False,1424.0,False,524.0,False
+2014-09-09,171,Liberia,2407.0,,False,2407.0,False,,False
+2014-09-10,172,Guinea,899.0,568.0,False,899.0,False,568.0,False
+2014-09-10,172,Nigeria,21.0,8.0,False,22.0,False,8.0,False
+2014-09-10,172,Senegal,1.0,,True,3.0,False,,False
+2014-09-10,172,Sierra Leone,1478.0,536.0,False,1478.0,False,536.0,False
+2014-09-13,175,Guinea,936.0,595.0,False,936.0,False,595.0,False
+2014-09-13,175,Liberia,,1296.0,False,,False,1296.0,False
+2014-09-13,175,Nigeria,21.0,8.0,False,22.0,False,8.0,False
+2014-09-13,175,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-09-13,175,Sierra Leone,1620.0,562.0,False,1620.0,False,562.0,False
+2014-09-14,176,Guinea,942.0,601.0,False,942.0,False,601.0,False
+2014-09-14,176,Liberia,2710.0,1459.0,False,2710.0,False,1459.0,False
+2014-09-14,176,Sierra Leone,1673.0,562.0,False,1673.0,False,562.0,False
+2014-09-17,179,Liberia,3022.0,1578.0,False,3022.0,False,1578.0,False
+2014-09-19,181,Guinea,1008.0,632.0,False,1008.0,False,632.0,False
+2014-09-20,182,Sierra Leone,1813.0,593.0,False,1813.0,False,593.0,False
+2014-09-21,183,Guinea,1022.0,635.0,False,1022.0,False,635.0,False
+2014-09-21,183,Liberia,3280.0,1677.0,False,3280.0,False,1677.0,False
+2014-09-21,183,Nigeria,20.0,8.0,True,22.0,False,8.0,False
+2014-09-21,183,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-09-21,183,Sierra Leone,1940.0,597.0,False,1940.0,False,597.0,False
+2014-09-23,185,Guinea,1074.0,648.0,False,1074.0,False,648.0,False
+2014-09-23,185,Liberia,3458.0,1830.0,False,3458.0,False,1830.0,False
+2014-09-23,185,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-09-23,185,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-09-23,185,Sierra Leone,2021.0,605.0,False,2021.0,False,605.0,False
+2014-09-28,190,Guinea,1157.0,710.0,False,1157.0,False,710.0,False
+2014-09-28,190,Liberia,3696.0,1998.0,False,3696.0,False,1998.0,False
+2014-09-28,190,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-09-28,190,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-09-28,190,Sierra Leone,2304.0,622.0,False,2304.0,False,622.0,False
+2014-10-01,193,Guinea,1199.0,739.0,False,1199.0,False,739.0,False
+2014-10-01,193,Liberia,3834.0,2069.0,False,3834.0,False,2069.0,False
+2014-10-01,193,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-10-01,193,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-10-01,193,Sierra Leone,2437.0,623.0,False,2437.0,False,623.0,False
+2014-10-01,193,United States,1.0,0.0,False,1.0,False,0.0,False
+2014-10-04,196,Liberia,3924.0,2210.0,False,3924.0,False,2210.0,False
+2014-10-05,197,Guinea,1298.0,768.0,False,1298.0,False,768.0,False
+2014-10-05,197,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-10-05,197,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-10-05,197,Sierra Leone,2789.0,879.0,False,2789.0,False,879.0,False
+2014-10-05,197,United States,1.0,0.0,False,1.0,False,0.0,False
+2014-10-07,199,Guinea,1350.0,778.0,False,1350.0,False,778.0,False
+2014-10-07,199,Liberia,4076.0,2316.0,False,4076.0,False,2316.0,False
+2014-10-08,200,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-10-08,200,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-10-08,200,Sierra Leone,2950.0,930.0,False,2950.0,False,930.0,False
+2014-10-08,200,Spain,1.0,1.0,False,1.0,False,1.0,False
+2014-10-08,200,United States,1.0,1.0,False,1.0,False,1.0,False
+2014-10-11,203,Liberia,4249.0,2458.0,False,4249.0,False,2458.0,False
+2014-10-12,204,Guinea,1472.0,843.0,False,1472.0,False,843.0,False
+2014-10-12,204,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-10-12,204,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-10-12,204,Sierra Leone,3252.0,1183.0,False,3252.0,False,1183.0,False
+2014-10-12,204,Spain,1.0,1.0,False,1.0,False,1.0,False
+2014-10-12,204,United States,2.0,1.0,False,2.0,False,1.0,False
+2014-10-13,205,Liberia,4262.0,2484.0,False,4262.0,False,2484.0,False
+2014-10-14,206,Guinea,1519.0,862.0,False,1519.0,False,862.0,False
+2014-10-14,206,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-10-14,206,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-10-14,206,Sierra Leone,3410.0,1200.0,False,3410.0,False,1200.0,False
+2014-10-14,206,Spain,1.0,1.0,False,1.0,False,1.0,False
+2014-10-14,206,United States,3.0,0.0,False,3.0,True,1.0,False
+2014-10-18,210,Liberia,4665.0,2705.0,False,4665.0,False,2705.0,False
+2014-10-19,211,Guinea,1540.0,904.0,False,1540.0,False,904.0,False
+2014-10-19,211,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-10-19,211,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-10-19,211,Sierra Leone,3706.0,1259.0,False,3706.0,False,1259.0,False
+2014-10-19,211,Spain,1.0,0.0,False,1.0,True,1.0,False
+2014-10-19,211,United States,3.0,1.0,False,3.0,False,1.0,False
+2014-10-21,213,Guinea,1553.0,926.0,False,1553.0,False,926.0,False
+2014-10-22,214,Mali,1.0,1.0,False,1.0,False,1.0,False
+2014-10-22,214,Sierra Leone,3896.0,1281.0,False,3896.0,False,1281.0,False
+2014-10-22,214,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-10-22,214,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-10-25,217,Liberia,6535.0,2413.0,False,6535.0,True,2705.0,False
+2014-10-27,219,Guinea,1906.0,997.0,False,1906.0,False,997.0,False
+2014-10-27,219,Mali,1.0,1.0,False,1.0,False,1.0,False
+2014-10-27,219,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-10-27,219,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-10-27,219,Sierra Leone,5235.0,1500.0,False,5235.0,False,1500.0,False
+2014-10-27,219,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-10-27,219,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-10-29,221,Guinea,1667.0,1018.0,True,1906.0,False,1018.0,False
+2014-10-29,221,Mali,1.0,1.0,False,1.0,False,1.0,False
+2014-10-29,221,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-10-29,221,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-10-29,221,Sierra Leone,5338.0,1510.0,False,5338.0,False,1510.0,False
+2014-10-29,221,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-10-29,221,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-10-31,223,Liberia,6525.0,2697.0,True,6535.0,False,2705.0,False
+2014-11-02,225,Guinea,1731.0,1041.0,False,1906.0,False,1041.0,False
+2014-11-02,225,Mali,1.0,1.0,False,1.0,False,1.0,False
+2014-11-02,225,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-11-02,225,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-11-02,225,Sierra Leone,4759.0,1070.0,True,5338.0,True,1510.0,False
+2014-11-02,225,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-11-02,225,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-11-03,226,Guinea,1760.0,1054.0,False,1906.0,False,1054.0,False
+2014-11-04,227,Liberia,6619.0,2766.0,False,6619.0,False,2766.0,False
+2014-11-04,227,Mali,1.0,1.0,False,1.0,False,1.0,False
+2014-11-04,227,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-11-04,227,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-11-04,227,Sierra Leone,4862.0,1130.0,False,5338.0,False,1510.0,False
+2014-11-04,227,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-11-04,227,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-11-08,231,Liberia,6822.0,2836.0,False,6822.0,False,2836.0,False
+2014-11-09,232,Guinea,1878.0,1142.0,False,1906.0,False,1142.0,False
+2014-11-09,232,Mali,1.0,1.0,False,1.0,False,1.0,False
+2014-11-09,232,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-11-09,232,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-11-09,232,Sierra Leone,5368.0,1169.0,False,5368.0,False,1510.0,False
+2014-11-09,232,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-11-09,232,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-11-10,233,Liberia,6878.0,2812.0,False,6878.0,True,2836.0,False
+2014-11-11,234,Guinea,1919.0,1166.0,False,1919.0,False,1166.0,False
+2014-11-11,234,Mali,4.0,3.0,False,4.0,False,3.0,False
+2014-11-11,234,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-11-11,234,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-11-11,234,Sierra Leone,5586.0,1187.0,False,5586.0,False,1510.0,False
+2014-11-11,234,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-11-11,234,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-11-15,238,Liberia,7069.0,2964.0,False,7069.0,False,2964.0,False
+2014-11-16,239,Guinea,1971.0,1192.0,False,1971.0,False,1192.0,False
+2014-11-16,239,Mali,5.0,5.0,False,5.0,False,5.0,False
+2014-11-16,239,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-11-16,239,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-11-16,239,Sierra Leone,6073.0,1250.0,False,6073.0,False,1510.0,False
+2014-11-16,239,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-11-16,239,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-11-18,241,Guinea,2047.0,1214.0,False,2047.0,False,1214.0,False
+2014-11-18,241,Liberia,7082.0,2963.0,False,7082.0,True,2964.0,False
+2014-11-18,241,Mali,6.0,6.0,False,6.0,False,6.0,False
+2014-11-18,241,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-11-18,241,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-11-18,241,Sierra Leone,6190.0,1267.0,False,6190.0,False,1510.0,False
+2014-11-18,241,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-11-18,241,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-11-22,245,Liberia,7168.0,3016.0,False,7168.0,False,3016.0,False
+2014-11-23,246,Guinea,2134.0,1260.0,False,2134.0,False,1260.0,False
+2014-11-23,246,Mali,7.0,6.0,False,7.0,False,6.0,False
+2014-11-23,246,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-11-23,246,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-11-23,246,Sierra Leone,6599.0,1398.0,False,6599.0,False,1510.0,False
+2014-11-23,246,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-11-23,246,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-11-28,251,Liberia,7635.0,3145.0,False,7635.0,False,3145.0,False
+2014-11-30,253,Guinea,2164.0,1327.0,False,2164.0,False,1327.0,False
+2014-11-30,253,Mali,7.0,6.0,False,7.0,False,6.0,False
+2014-11-30,253,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-11-30,253,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-11-30,253,Sierra Leone,7312.0,1583.0,False,7312.0,False,1583.0,False
+2014-11-30,253,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-11-30,253,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-12-03,256,Liberia,7719.0,3177.0,False,7719.0,False,3177.0,False
+2014-12-07,260,Guinea,2292.0,1428.0,False,2292.0,False,1428.0,False
+2014-12-07,260,Mali,7.0,6.0,False,7.0,False,6.0,False
+2014-12-07,260,Nigeria,20.0,8.0,False,22.0,False,8.0,False
+2014-12-07,260,Senegal,1.0,0.0,False,3.0,False,0.0,False
+2014-12-07,260,Sierra Leone,7897.0,1768.0,False,7897.0,False,1768.0,False
+2014-12-07,260,Spain,1.0,0.0,False,1.0,False,1.0,False
+2014-12-07,260,United States,4.0,1.0,False,4.0,False,1.0,False
+2014-12-09,262,Liberia,7797.0,3290.0,False,7797.0,False,3290.0,False
+2014-12-14,267,Guinea,2416.0,1525.0,False,2416.0,False,1525.0,False
+2014-12-14,267,Sierra Leone,8356.0,2085.0,False,8356.0,False,2085.0,False
+2014-12-18,271,Liberia,7830.0,3376.0,False,7830.0,False,3376.0,False
+2014-12-20,273,Guinea,2571.0,1586.0,False,2571.0,False,1586.0,False
+2014-12-20,273,Liberia,7862.0,3384.0,False,7862.0,False,3384.0,False
+2014-12-20,273,Sierra Leone,8939.0,2556.0,False,8939.0,False,2556.0,False
+2014-12-21,274,Guinea,2597.0,1607.0,False,2597.0,False,1607.0,False
+2014-12-21,274,Sierra Leone,9004.0,2582.0,False,9004.0,False,2582.0,False
+2014-12-24,277,Guinea,2630.0,,False,2630.0,False,,False
+2014-12-24,277,Liberia,7977.0,3413.0,False,7977.0,False,3413.0,False
+2014-12-24,277,Sierra Leone,9203.0,2655.0,False,9203.0,False,2655.0,False
+2014-12-27,280,Guinea,2695.0,1697.0,False,2695.0,False,1697.0,False
+2014-12-27,280,Sierra Leone,9409.0,2732.0,False,9409.0,False,2732.0,False
+2014-12-28,281,Guinea,2706.0,1708.0,False,2706.0,False,1708.0,False
+2014-12-28,281,Liberia,8018.0,3423.0,False,8018.0,False,3423.0,False
+2014-12-28,281,Sierra Leone,9446.0,2758.0,False,9446.0,False,2758.0,False
+2014-12-31,284,Guinea,2730.0,1739.0,False,2730.0,False,1739.0,False
+2014-12-31,284,Liberia,8115.0,3471.0,False,8115.0,False,3471.0,False
+2014-12-31,284,Sierra Leone,9633.0,2827.0,False,9633.0,False,2827.0,False
+2015-01-02,286,Liberia,8157.0,3496.0,False,8157.0,False,3496.0,False
+2015-01-03,287,Guinea,2769.0,1767.0,False,2769.0,False,1767.0,False
+2015-01-03,287,Liberia,8166.0,3496.0,False,8166.0,False,3496.0,False
+2015-01-03,287,Sierra Leone,9722.0,2915.0,False,9722.0,False,2915.0,False
+2015-01-04,288,Guinea,2775.0,1781.0,False,2775.0,False,1781.0,False
+2015-01-04,288,Sierra Leone,9780.0,2943.0,False,9780.0,False,2943.0,False
+2015-01-05,289,Guinea,2776.0,1786.0,False,2776.0,False,1786.0,False
+2015-01-05,289,Sierra Leone,10030.0,2977.0,False,10030.0,False,2977.0,False

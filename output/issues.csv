@@ -1,0 +1,34 @@
+date,country,cases,issue,deaths
+2014-03-28,Liberia,3.0,cumulative cases decreased from previous report,
+2014-03-28,Liberia,,cumulative deaths decreased from previous report,3.0
+2014-03-28,Sierra Leone,2.0,cumulative cases decreased from previous report,
+2014-03-28,Sierra Leone,,cumulative deaths decreased from previous report,2.0
+2014-03-29,Liberia,,cumulative deaths decreased from previous report,2.0
+2014-04-20,Liberia,,cumulative deaths decreased from previous report,6.0
+2014-04-22,Sierra Leone,0.0,cumulative cases decreased from previous report,
+2014-04-22,Sierra Leone,,cumulative deaths decreased from previous report,0.0
+2014-05-01,Liberia,13.0,cumulative cases decreased from previous report,
+2014-05-10,Guinea,233.0,cumulative cases decreased from previous report,
+2014-05-10,Guinea,,cumulative deaths decreased from previous report,157.0
+2014-05-10,Liberia,12.0,cumulative cases decreased from previous report,
+2014-06-10,Liberia,13.0,deaths exceed cases,24.0
+2014-06-18,Guinea,390.0,cumulative cases decreased from previous report,
+2014-06-18,Sierra Leone,,cumulative deaths decreased from previous report,28.0
+2014-07-02,Guinea,412.0,cumulative cases decreased from previous report,
+2014-07-06,Guinea,408.0,cumulative cases decreased from previous report,
+2014-07-12,Guinea,406.0,cumulative cases decreased from previous report,
+2014-07-12,Guinea,,cumulative deaths decreased from previous report,304.0
+2014-07-17,Guinea,410.0,cumulative cases decreased from previous report,
+2014-08-11,Nigeria,12.0,cumulative cases decreased from previous report,
+2014-09-07,Nigeria,21.0,cumulative cases decreased from previous report,
+2014-09-10,Senegal,1.0,cumulative cases decreased from previous report,
+2014-09-21,Nigeria,20.0,cumulative cases decreased from previous report,
+2014-10-14,United States,,cumulative deaths decreased from previous report,0.0
+2014-10-19,Spain,,cumulative deaths decreased from previous report,0.0
+2014-10-25,Liberia,,cumulative deaths decreased from previous report,2413.0
+2014-10-29,Guinea,1667.0,cumulative cases decreased from previous report,
+2014-10-31,Liberia,6525.0,cumulative cases decreased from previous report,
+2014-11-02,Sierra Leone,4759.0,cumulative cases decreased from previous report,
+2014-11-02,Sierra Leone,,cumulative deaths decreased from previous report,1070.0
+2014-11-10,Liberia,,cumulative deaths decreased from previous report,2812.0
+2014-11-18,Liberia,,cumulative deaths decreased from previous report,2963.0
